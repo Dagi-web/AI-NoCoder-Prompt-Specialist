@@ -1,0 +1,53 @@
+# ── Operating System ──────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editors & IDEs ────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# ── Logs & Temp Files ─────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# ── Environment & Secrets ─────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Node (if tooling is ever added) ───────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ── Build Output (if tooling is ever added) ───────────────────
+dist/
+build/
+out/
+
+# ── Local Dev Servers ─────────────────────────────────────────
+.cache/
+.parcel-cache/
+
+# ── Misc ──────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
